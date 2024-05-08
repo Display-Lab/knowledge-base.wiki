@@ -1,5 +1,3 @@
-# Improving Causal Pathway
-
 ## Introduction
 
 This pathway describes the influence of feedback interventions that show the message recipient that their performance has improved. Feedback messages about improving performance motivate providers by enhancing providers' knowledge about their performance trends and fostering a sense of optimism. Example feedback messages that are part of the Improving Causal Pathway include "Your performance is improving" and "Congratulations on your improved performance."
