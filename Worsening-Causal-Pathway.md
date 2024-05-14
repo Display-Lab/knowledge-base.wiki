@@ -1,5 +1,5 @@
 ## Introduction
-This pathway describes the influence of feedback interventions informing the recipient that their performance is worse than that of the prior month. The causal pathway model is made up of preconditions, moderators, mechanisms, and outcomes.
+This pathway describes the influence of feedback interventions informing the recipient that their performance is worse than that of the prior month.
 
 ### Preconditions
 There are two necessary preconditions for the success of feedback intervention using the worsening causal pathway. They are subdivided into informational and message preconditions, and are as follows:
