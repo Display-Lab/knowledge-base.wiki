@@ -1,4 +1,4 @@
-## Worsening Causal Pathway
+## Introduction
 This pathway describes the influence of feedback interventions informing the recipient that their performance is worse than that of the prior month. The causal pathway model is made up of preconditions, moderators, mechanisms, and outcomes.
 
 ### Preconditions
