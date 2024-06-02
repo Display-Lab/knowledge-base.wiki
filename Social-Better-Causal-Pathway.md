@@ -1,4 +1,4 @@
-### Introduction
+## Introduction
 The causal pathway "social better" describes the influence of feedback interventions that show the recipient that their performance is better than that of a social comparator, such as a top performer benchmark or peer average. 
 
 ### Preconditions
