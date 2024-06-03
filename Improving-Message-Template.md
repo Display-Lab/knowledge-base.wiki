@@ -1,4 +1,4 @@
-Message templates represent a possible motivational message that a precision feedback system can send. There are two message templates that the precision feedback system can access for this vignette: 
+Message templates represent a possible motivational message that a precision feedback system can send. There are two message templates that the precision feedback system can access for performance improving: 
 
 A. `The Performance Improving`[<sub>(GH)</sub>](https://github.com/Display-Lab/knowledge-base/blob/main/message_templates/performance_improving.json) message template contains the following message: 
 > Your performance is improving this month for the measure [measure name].
