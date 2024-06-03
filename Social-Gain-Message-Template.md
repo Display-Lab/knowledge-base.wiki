@@ -1,4 +1,4 @@
-Message templates represent possible motivational messages that a precision feedback system can send. There are three message templates that the precision feedback system can access for this vignette: 
+Message templates represent possible motivational messages that a precision feedback system can send. There are three message templates that the precision feedback system can access for achievement of a peer benchmark: 
 
 The `Achieved top 10% peer benchmark` [<sub>(GH)</sub>](https://github.com/Display-Lab/knowledge-base/blob/main/message_templates/achieved_top_10_peer_benchmark.json) message reads:
 > You reached the top 10% peer benchmark this month for the measure [Measure name].
