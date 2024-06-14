@@ -6,7 +6,7 @@ There are currently signal detector functions for 11 classes of motivating perfo
 The comparison signal detector function compares the performance level of a feedback recipient for a specfic measure against the level of a benchmark, such as the peer performance benchmarks or the goal value for that particular measure. This function evaluates differently for both types of gaps, both positive and negative, relative to the performance level and the list of comparator values that are pre-defined by the pipeline. When the recipient's performance level is above that of a comparator, the comparison _detect method denotes that there exists a positive gap in performance level, which is a kind of motivating information. When this detector is activated, the positive or negative gap motivating information is used to influence the rank of corresponding precision feedback message templates.
 
 ## Example 1
-Below are examples of performance data that leads to the detection of a comparison signal.
+Below is an example of performance data that leads to the detection of a comparison signal for the measure PONV 05.
 
 |Month|Performance Level|Peer Average|75th Percentile Benchmark|90th Percentile Benchmark|MPOG Goal|
 |-----|-----------------|------------|-------------------------|-------------------------|--|
@@ -15,6 +15,17 @@ Below are examples of performance data that leads to the detection of a comparis
 |Dec  | ***91%***| 85| 88| 92|90|
 
 - For the month of December, this performance data will generate a positive gap signal relative to the 50th and 75th peer performance percentile benchmarks, as well as a negative gap signal between the performance level and the 90th percentile benchmark. 
+
+## Example 2
+Below is an example of performance data that leads to the detection of a comparison signal for the measure TEMP 02.
+
+|Month|Performance Level|Peer Average|75th Percentile Benchmark|90th Percentile Benchmark|MPOG Goal|
+|-----|-----------------|------------|-------------------------|-------------------------|--|
+|Jan  |       92%| 90| 92| 95|92|
+|Feb  | ***90%***| 90| 92| 95|92|
+|Mar  | ***88%***| 90| 92| 95|92|
+
+- For the month of March, this performance data will generate a negative gap signal relative to the 50th and 75th peer performance percentile benchmarks, as well as a negative gap signal between the performance level and the 90th percentile benchmark. 
 
 ## Implementation
 
@@ -47,7 +58,7 @@ Below is an example of performance data that leads to the detection of a trend s
 
 - For the month of March, this performance data will generate a negative trend signal. The magnitude of the trend will be evaluated as -2, the formula below denotes how this magnitude is determined:
      - trend magnitude = (month t0 - month t2)/2
-     - trend magnitude = **(88 - 98)/2 = -2**
+     - trend magnitude = **(88 - 92)/2 = -2**
 
 ## Implementation
 The method operates with the current formula:
