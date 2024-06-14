@@ -25,7 +25,7 @@ Below is an example of performance data that leads to the detection of a compari
 |Feb  | ***90%***| 90| 92| 95|92|
 |Mar  | ***88%***| 90| 92| 95|92|
 
-- For the month of March, this performance data will generate a negative gap signal relative to the 50th and 75th peer performance percentile benchmarks, as well as a negative gap signal between the performance level and the 90th percentile benchmark. 
+- For the month of March, this performance data will generate a negative gap signal relative to the 50th, 75th and 90th peer performance percentile benchmarks.
 
 ## Implementation
 
