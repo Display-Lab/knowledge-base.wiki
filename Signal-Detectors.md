@@ -41,13 +41,13 @@ Below is another example of performance data that leads to the detection of a tr
 
 |Month|Performance Level|Peer Average|75th Percentile Benchmark|90th Percentile Benchmark|MPOG Goal|
 |-----|-----------------|------------|-------------------------|-------------------------|--|
-|Jan  |       88%| 90| 92| 95|92|
+|Jan  |       92%| 92| 92| 95|92|
 |Feb  | ***90%***| 90| 92| 95|92|
-|Mar  | ***92%***| 92| 94| 95|92|
+|Mar  | ***88%***| 90| 92| 95|92|
 
-- For the month of December, this performance data will generate a positive trend signal. The magnitude of the trend will be evaluated as 3, the formula below denotes how this magnitude is determined:
+- For the month of March, this performance data will generate a negative trend signal. The magnitude of the trend will be evaluated as -2, the formula below denotes how this magnitude is determined:
      - trend magnitude = (month t0 - month t2)/2
-     - trend magnitude = **(92 - 88)/2 = 2**
+     - trend magnitude = **(88 - 98)/2 = -2**
 
 ## Implementation
 The method operates with the current formula:
