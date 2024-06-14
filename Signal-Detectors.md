@@ -41,7 +41,7 @@ Below is an example of performance data that leads to the detection of a trend s
 
 |Month|Performance Level|Peer Average|75th Percentile Benchmark|90th Percentile Benchmark|MPOG Goal|
 |-----|-----------------|------------|-------------------------|-------------------------|--|
-|Jan  |       92%| 92| 92| 95|92|
+|Jan  |       92%| 90| 92| 95|92|
 |Feb  | ***90%***| 90| 92| 95|92|
 |Mar  | ***88%***| 90| 92| 95|92|
 
