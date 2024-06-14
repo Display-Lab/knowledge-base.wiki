@@ -37,7 +37,7 @@ Below is an example of performance data that leads to the detection of a trend s
      - trend magnitude = **(91 - 85)/2 = 3**
 
 ## Example 2
-Below is another example of performance data that leads to the detection of a trend signal for the measure TEMP 02.
+Below is an example of performance data that leads to the detection of a trend signal for the measure TEMP 02.
 
 |Month|Performance Level|Peer Average|75th Percentile Benchmark|90th Percentile Benchmark|MPOG Goal|
 |-----|-----------------|------------|-------------------------|-------------------------|--|
