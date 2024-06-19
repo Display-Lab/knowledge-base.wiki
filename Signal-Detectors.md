@@ -1,4 +1,6 @@
 # Signal Detectors
+Signal detectors were created as programming code to detect motivating performance information as signals in any individual's past performance data. They were tested with clinical performance data that exhibited the idealized features of motivating performance information, such as increasing trends and negative performance comparisons for an individual healthcare professional or team. This code can be understood as an interpretation of theory-based definitions for each type of motivating performance information.
+
 There are currently signal detector functions for 11 classes of motivating performance information, including their subclasses and additional magnitude characteristics that moderate the motivational potential of feedback messages. These functions are undergoing refactoring as standalone knowledge models in PFKB. One example of a signal detector function is the _comparison()_ function, which detects comparison signals against a predefined list of comparators using performance levels in performance content. For this function, the signal is calculated as a simple difference, and it returns a list of resources representing each signal detected, classified as a positive or negative comparison, with its magnitude characteristic, “comparison size”.
 
 # Comparison Signal Detector
